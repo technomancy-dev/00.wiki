@@ -7,7 +7,7 @@ Either you don't want to use SST or tried and experienced difficulties. Whicheve
 
 Here is each step in detail. 
 
-## Create a default configuration set for that identity. 
+## Create a default configuration set. 
 
 Depending on your region you want to go to a url like https://us-east-1.console.aws.amazon.com/ses/home?region=us-east-1#/configuration-sets
 Or click the Configuration sets tab in SES's sidebar.
