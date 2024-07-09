@@ -1,6 +1,6 @@
 Either you don't want to use SST or tried and experienced difficulties. Whichever the case here is how to set up the SQS Queue 00 needs manually. The high level overview can be summarized in a few steps. 
 
-1. Create a default configuration set for that identity. 
+1. Create a default configuration set. 
 1. Set up SES and a sending identity and set configuration set.
 3. Add an event destination that is an SNS destination type. 
 4. Create a subscription to this SNS destination with an SQS Queue. 
