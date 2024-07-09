@@ -23,7 +23,7 @@ Click the Orange `Create Identity` button. Pick email or domain, then set the de
 
 ## Add an event destination that is an SNS destination type. 
 
-Go to the configuration set you made and got to `Event Destinations` click `Add Destination` and select the following: Sends, Rejects, Deliveries, Complaints.
+Go to the configuration set you made and go to `Event Destinations` click `Add Destination` and select the following: Sends, Rejects, Deliveries, Complaints.
 
 Click next and choose SNS as the destination type. Select create SNS topic and name it. Select it from the dropdown now. Click `Next` then `Add Destination`
 
