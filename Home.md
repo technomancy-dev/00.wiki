@@ -1,4 +1,4 @@
-# Double-Zero Field Guide. 
+# Double-Zero Field Guide
 
 Here you will find resources for using 00 and hosting guides. 
 
